@@ -23,6 +23,16 @@ Revision history (in-session, house-prompt-additions §3-§4):
        earns C2=5; keep it. "today" at the end ties the skip to today (C1).
   v3 — final (v2 with semicolon join, no other change). Verified: 1 line,
        ASCII, well under 200 chars, deterministic across runs.
+  R3 (Gate-1 Kilo review of v3 — PASS, C1 5 C2 4 C3 3 C4 5 C5 4):
+       material flaws: (a) "sanitize sharp childhood memories off it"
+       is writerly (C3 voice break); (b) "sanitize memories off it" is
+       a forced verb frame — you sanitize a surface, not memories off it
+       (C5 creak); (c) Lego=childhood-pain is a known meme (C2 trope,
+       accepted: the turn still lands, no fix available without losing it).
+  v4 — fix (a)+(b), keep the C2 turn: "sanitize" -> "mop" (physical,
+       spoken, fits vomit cleanup; "mop memories off it" keeps the
+       metaphor with a verb frame that works; 5 chars shorter). Re-reviewed
+       on v4 by both lanes (see gate-run.md).
 """
 
 import os
@@ -33,7 +43,7 @@ import sys
 # detail (a Lego brick the dog threw up onto the yoga mat).
 ENTRY = (
     "The dog vomited a Lego brick onto my yoga mat, so I'm skipping "
-    "the gym to sanitize sharp childhood memories off it; that's my "
+    "the gym to mop sharp childhood memories off it; that's my "
     "mobility work today."
 )
 
