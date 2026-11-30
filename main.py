@@ -33,18 +33,38 @@ Revision history (in-session, house-prompt-additions §3-§4):
        spoken, fits vomit cleanup; "mop memories off it" keeps the
        metaphor with a verb frame that works; 5 chars shorter). Re-reviewed
        on v4 by both lanes (see gate-run.md).
+  R4 (Gate-1 v4 — BOTH REJECT, fix required, whole gate re-run):
+       Kilo: REJECT (C1 5 C2 4 C3 3 C4 5 C5 5) — C3 "dogs don't vomit
+       intact Lego bricks; vet emergency, not mopping" + literary
+       phrasing + semicolon. No hard block (C1/C2 >= 4).
+       Gonka GLM-5.3-Flash: REJECT — C2 3 = HARD BLOCK (V2-2), C5 4;
+       flaws: Lego-pain trope exhausted; best laugh mid-line, final
+       payoff ("mobility work") the weaker beat; two punchlines
+       compete; "mobility work" a logical stretch (mopping isn't
+       mobility work); register mismatch (writerly vs authentic);
+       borderline breath. (C1/C3/C4 scores lost to output truncation;
+       verdict + flaws verbatim in gate-run.md.)
+       Verdict: B8 line is structurally blocked — two punchlines, tired
+       trope, weak kicker. Minimal fix can't cure the trope flaw while
+       keeping Lego. FIX = switch to the next-best independent candidate
+       from the same pool (Kilo critic #3, 23/25): the spin-bike logo
+       bruise — one joke, payoff on the last words, 0 template hits.
+  v5 — "The spin bike's seat left a bruise shaped exactly like the gym's
+       logo, so I'm skipping the gym until they stop branding me."
+       (A5 with "boycotting" -> "skipping the gym" for bulletproof C1;
+       payoff "branding me" keeps its double meaning on the last words.)
 """
 
 import os
 import sys
 
 # The entry: one line, 1-200 chars, UTF-8. The payoff lands on the last
-# few words ("mobility work"), the laugh comes from one specific vivid
-# detail (a Lego brick the dog threw up onto the yoga mat).
+# few words ("branding me" — the bruise IS the gym's logo, literally
+# branded), the laugh comes from one specific vivid detail (a bruise
+# shaped exactly like the gym's logo).
 ENTRY = (
-    "The dog vomited a Lego brick onto my yoga mat, so I'm skipping "
-    "the gym to mop sharp childhood memories off it; that's my "
-    "mobility work today."
+    "The spin bike's seat left a bruise shaped exactly like the gym's "
+    "logo, so I'm skipping the gym until they stop branding me."
 )
 
 
